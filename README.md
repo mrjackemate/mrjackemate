@@ -1,12 +1,21 @@
-- 👋 Hi, I’m @mrjackemate
-- 👀 I’m interested in all sorts of programming 
-- 🌱 I’m currently learning Python, Visual Studio Code
-- 💞️ I’m looking to collaborate on anything and everything as long as i am learning
-- 📫 How to reach me josesanchezconrado@gmail.com
-- 😄 Pronouns: engineer, photograper, avid cyclist, coffee lover
-- ⚡ Fun fact: I am jaranero
+# ¡Hola! Soy Jose Luis Sanchez 👋
 
-<!---
-mrjackemate/mrjackemate is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+🎓 **Docente de Inglés** | Chacsinkín, Yucatán, México  
+📜 **Cédula Profesional:** 15885511  
+💡 **Enfoque:** Tecnología Educativa (EdTech), Gamificación e Innovación Pedagógica
+
+---
+
+### 👨‍🏫 Sobre mí
+Soy profesor de inglés apasionado por integrar la tecnología en el aula de clases. Me dedico a diseñar y desarrollar aplicaciones web interactivas que faciliten y motiven el aprendizaje del idioma inglés en estudiantes de secundaria.
+
+### 🚀 Proyecto Actual
+- 🐝 **Spelling Bee Trainer 2027:** Aplicación web interactiva diseñada para entrenar a estudiantes de 1.º de secundaria con audio en tiempo real, repetición espaciada y desafíos de deletreo rumbo al concurso de abril de 2027.
+
+### 🛠️ Tecnologías y Herramientas
+- **Web Dev:** HTML5, CSS3, JavaScript (Web Speech API, LocalStorage, PWA)
+- **Plataformas:** GitHub Pages, Web-based EdTech Tools
+
+---
+
+📫 *Creado con el compromiso de fortalecer la educación pública y el aprendizaje del inglés mediante la tecnología.*
